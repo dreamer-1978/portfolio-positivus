@@ -1,0 +1,19 @@
+.team {
+  display: flex;
+  flex-direction: column;
+  row-gap: 40px;
+
+&__list {
+
+  @include mobile {
+    row-gap: 20px;
+  }
+}
+
+  &__button {
+    align-self: end;
+    min-width: 270px;
+  }
+
+
+}

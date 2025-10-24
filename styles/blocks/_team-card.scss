@@ -1,0 +1,71 @@
+.team-card {
+  height: 100%;
+  border: var(--border);
+  border-radius: var(--border-radius-large);
+  padding: 40px 35px;
+  box-shadow: var(--shadow);
+
+  @include mobile {
+    padding-inline: 50px;
+  }
+
+  &__header {
+    display: flex;
+  }
+
+  &__image{
+    &:not(:last-child) {
+      margin-right: 20px;
+    }
+  }
+
+  &__info {
+    align-self: end;
+
+    &:not(:last-child) {
+      margin-right: 10px;
+    }
+  }
+
+  &__post {
+    font-size: 18px;
+
+    @include mobile {
+      font-size: 16px;
+    }
+  }
+
+  &__link {
+    @include flex-center;
+    @include square(34px);
+    flex-shrink: 0;
+    background-color: var(--color-dark);
+    color: var(--color-accent);
+    border-radius: 50%;
+    align-self: start;
+    margin-left: auto;
+  }
+
+  &__name {
+
+    &:not(:last-child) {
+      margin-bottom: 3px;
+    }
+
+    @include mobile {
+      font-size: 18px;
+    }
+  }
+
+  &__body {
+    padding-top: 28px;
+    border-top: var(--border);
+    margin-top: 28px;
+
+    @include mobile {
+      font-size: 16px;
+      padding-top: 20px;
+      margin-top: 20px;
+    }
+  }
+}
